@@ -1,0 +1,27 @@
+.app-shell {
+  min-height: 100vh;
+  padding: 1.5rem 0 3rem;
+}
+
+.hero-glow {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at 20% 20%, rgba(54, 82, 225, 0.2), transparent 32%),
+    radial-gradient(circle at 80% 12%, rgba(255, 107, 107, 0.14), transparent 30%),
+    radial-gradient(circle at 40% 70%, rgba(12, 203, 159, 0.12), transparent 28%);
+  z-index: -1;
+  filter: blur(36px);
+  pointer-events: none;
+}
+
+.avatar-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 700;
+}
