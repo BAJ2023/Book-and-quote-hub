@@ -1,0 +1,7 @@
+book-quote-app/node_modules/
+book-quote-app/dist/
+BookQuoteApi/bin/
+BookQuoteApi/obj/
+.DS_Store
+*.log
+Thumbs.db
